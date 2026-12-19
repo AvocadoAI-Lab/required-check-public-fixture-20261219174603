@@ -1,0 +1,8 @@
+{
+  "name": "synthetic-release-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "typescript": "6.0.3"
+  }
+}
