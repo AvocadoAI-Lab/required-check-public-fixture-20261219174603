@@ -1,1 +1,1 @@
-export const fixtureLabel = "synthetic baseline";
+export const fixtureLabel = "synthetic revised input";
